@@ -1,0 +1,32 @@
+# === Виртуальные окружения и Python ===
+.venv/
+manim_env/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# === Manim: рендер, кэш и временный LaTeX ===
+media/
+partial_movie_files/
+*.log
+*.aux
+*.dvi
+*.xdv
+*.toc
+
+# === Manim Slides: сгенерированные клипы и сборки ===
+slides/
+/*.html
+/*_assets/
+*.pptx
+
+# === Jupyter ===
+.ipynb_checkpoints/
+
+# === IDE и Windows ===
+.vscode/
+Thumbs.db
+desktop.ini
+.DS_Store
